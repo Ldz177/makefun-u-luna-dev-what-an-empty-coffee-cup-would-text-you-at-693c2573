@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/Ldz177/makefun-u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/rank.svg)](https://make.fun/bounty/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
 [![reward](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/Ldz177/makefun-u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/reward.svg)](https://make.fun/bounty/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
 
-A single 109-character text from an empty coffee cup at 3 PM, pleading with its human for an afternoon refill.
+One 109-character text, sent by an empty coffee cup at 3 PM, begging its human for an afternoon refill.
 
 ## Run it
 
